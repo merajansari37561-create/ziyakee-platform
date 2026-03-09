@@ -1,15 +1,141 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Shop | ZIYAKEE</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Now - ZIYAKEE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<h2>Our Products</h2>
-<div class="product">
-  <img src="https://via.placeholder.com/200">
-  <p>Sample Product</p>
-  <button>Add to Cart</button>
-</div>
+    <!-- Same Header as index.html -->
+    <header class="header">
+        <!-- Copy header from index.html -->
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>Shop Collection</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <span>Shop</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <section class="shop-section">
+        <div class="container">
+            <div class="shop-wrapper">
+                <!-- Sidebar Filters -->
+                <aside class="shop-sidebar">
+                    <div class="filter-widget">
+                        <h3>Categories</h3>
+                        <ul>
+                            <li><a href="#">Men's Wear</a> <span>(45)</span></li>
+                            <li><a href="#">Women's Wear</a> <span>(52)</span></li>
+                            <li><a href="#">Accessories</a> <span>(23)</span></li>
+                            <li><a href="#">Footwear</a> <span>(18)</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Price Range</h3>
+                        <div class="price-range">
+                            <input type="range" min="0" max="10000" value="5000">
+                            <div class="price-inputs">
+                                <input type="number" placeholder="Min" value="0">
+                                <input type="number" placeholder="Max" value="10000">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Size</h3>
+                        <div class="size-options">
+                            <label><input type="checkbox"> S</label>
+                            <label><input type="checkbox"> M</label>
+                            <label><input type="checkbox"> L</label>
+                            <label><input type="checkbox"> XL</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-widget">
+                        <h3>Color</h3>
+                        <div class="color-options">
+                            <span class="color" style="background: black;"></span>
+                            <span class="color" style="background: white;"></span>
+                            <span class="color" style="background: blue;"></span>
+                            <span class="color" style="background: red;"></span>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Products Grid -->
+                <div class="shop-products">
+                    <!-- Toolbar -->
+                    <div class="shop-toolbar">
+                        <p>Showing 1-12 of 45 results</p>
+                        <select>
+                            <option>Default Sorting</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Newest First</option>
+                        </select>
+                    </div>
+
+                    <!-- Products -->
+                    <div class="products-grid">
+                        <!-- Product Card 1 -->
+                        <div class="product-card">
+                            <div class="product-image">
+                                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Product">
+                                <div class="product-actions">
+                                    <button onclick="addToCart(1, 'Premium T-Shirt', 1299)"><i class="fas fa-shopping-cart"></i></button>
+                                    <button onclick="addToWishlist(1)"><i class="far fa-heart"></i></button>
+                                    <button onclick="quickView(1)"><i class="fas fa-eye"></i></button>
+                                </div>
+                                <span class="product-badge sale">-20%</span>
+                            </div>
+                            <div class="product-info">
+                                <h3><a href="product.html?id=1">Premium Cotton T-Shirt</a></h3>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span>(45)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current">₹1,299</span>
+                                    <span class="original">₹1,599</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Add more product cards similarly -->
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <a href="#" class="active">1</a>
+                        <a href="#">2</a>
+                        <a href="#">3</a>
+                        <a href="#">4</a>
+                        <a href="#"><i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Same Footer as index.html -->
+    <footer class="footer">
+        <!-- Copy footer from index.html -->
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
 </body>
 </html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - ZIYAKEE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Simple Header for Checkout -->
+    <header class="checkout-header">
+        <div class="container">
+            <div class="logo">
+                <h1>ZIYAKEE<span>.</span></h1>
+            </div>
+            <div class="checkout-steps">
+                <span class="step active">1. Cart</span>
+                <span class="step active">2. Checkout</span>
+                <span class="step">3. Payment</span>
+                <span class="step">4. Confirmation</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <div class="checkout-wrapper">
+                <!-- Billing Details -->
+                <div class="billing-details">
+                    <h2>Billing Details</h2>
+                    
+                    <form id="checkoutForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name *</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name *</label>
+                                <input type="text" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Email Address *</label>
+                            <input type="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Address *</label>
+                            <input type="text" placeholder="Street address" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>City *</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>State *</label>
+                                <select required>
+                                    <option value="">Select State</option>
+                                    <option>Maharashtra</option>
+                                    <option>Delhi</option>
+                                    <option>Karnataka</option>
+                                    <option>Tamil Nadu</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Pincode *</label>
+                                <input type="text" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Country</label>
+                                <input type="text" value="India" readonly>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" id="differentShipping"> 
+                                Ship to different address?
+                            </label>
+                        </div>
+
+                        <div id="shippingAddress" style="display: none;">
+                            <h3>Shipping Address</h3>
+                            <!-- Same fields as above -->
+                        </div>
+
+                        <div class="form-group">
+                            <label>Order Notes (Optional)</label>
+                            <textarea rows="4" placeholder="Notes about your order..."></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h2>Your Order</h2>
+                    
+                    <div class="order-items">
+                        <div class="order-item">
+                            <span>Premium T-Shirt × 1</span>
+                            <span>₹1,299</span>
+                        </div>
+                        <div class="order-item">
+                            <span>Classic Hoodie × 1</span>
+                            <span>₹2,499</span>
+                        </div>
+                    </div>
+
+                    <div class="order-totals">
+                        <div class="total-row">
+                            <span>Subtotal:</span>
+                            <span>₹3,798</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Shipping:</span>
+                            <span>₹99</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Tax:</span>
+                            <span>₹684</span>
+                        </div>
+                        <div class="total-row discount">
+                            <span>Discount:</span>
+                            <span>-₹200</span>
+                        </div>
+                        <div class="total-row grand-total">
+                            <span>Total:</span>
+                            <span>₹4,381</span>
+                        </div>
+                    </div>
+
+                    <div class="payment-methods">
+                        <h3>Payment Method</h3>
+                        
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="cod" checked>
+                            <span class="payment-details">
+                                <strong>Cash on Delivery</strong>
+                                <small>Pay when you receive</small>
+                            </span>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="card">
+                            <span class="payment-details">
+                                <strong>Credit/Debit Card</strong>
+                                <small>Visa, Mastercard, RuPay</small>
+                            </span>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="upi">
+                            <span class="payment-details">
+                                <strong>UPI</strong>
+                                <small>Google Pay, PhonePe, Paytm</small>
+                            </span>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="netbanking">
+                            <span class="payment-details">
+                                <strong>Net Banking</strong>
+                                <small>All major banks</small>
+                            </span>
+                        </label>
+                    </div>
+
+                    <button class="btn-primary place-order-btn" onclick="placeOrder()">
+                        Place Order ₹4,381
+                    </button>
+
+                    <p class="terms">
+                        By placing your order, you agree to our 
+                        <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>

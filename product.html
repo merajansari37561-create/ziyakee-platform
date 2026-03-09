@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - ZIYAKEE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Same Header -->
+
+    <section class="product-details">
+        <div class="container">
+            <div class="product-wrapper">
+                <!-- Product Gallery -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Product" id="mainImage">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb" onclick="changeImage(this.src)">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb" onclick="changeImage(this.src)">
+                        <img src="https://images.unsplash.com/photo-1583744946564-b52ac1c389c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Thumb" onclick="changeImage(this.src)">
+                    </div>
+                </div>
+
+                <!-- Product Info -->
+                <div class="product-info">
+                    <h1>Premium Cotton T-Shirt</h1>
+                    
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>45 Reviews</span>
+                    </div>
+
+                    <div class="product-price">
+                        <span class="current">₹1,299</span>
+                        <span class="original">₹1,599</span>
+                        <span class="discount">Save ₹300 (20%)</span>
+                    </div>
+
+                    <div class="product-short-desc">
+                        <p>Premium quality cotton t-shirt, perfect for everyday wear. Soft, comfortable, and durable.</p>
+                    </div>
+
+                    <div class="product-variations">
+                        <div class="size-selector">
+                            <label>Size:</label>
+                            <div class="size-options">
+                                <span class="size active">S</span>
+                                <span class="size">M</span>
+                                <span class="size">L</span>
+                                <span class="size">XL</span>
+                            </div>
+                        </div>
+
+                        <div class="color-selector">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                <span class="color" style="background: black;" onclick="selectColor('black')"></span>
+                                <span class="color" style="background: white;" onclick="selectColor('white')"></span>
+                                <span class="color" style="background: blue;" onclick="selectColor('blue')"></span>
+                                <span class="color" style="background: red;" onclick="selectColor('red')"></span>
+                            </div>
+                        </div>
+
+                        <div class="quantity-selector">
+                            <label>Quantity:</label>
+                            <div class="quantity-controls">
+                                <button onclick="decrementQuantity()">-</button>
+                                <input type="number" value="1" min="1" id="quantity">
+                                <button onclick="incrementQuantity()">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-primary" onclick="addToCart(1, 'Premium T-Shirt', 1299)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                        <button class="btn btn-outline" onclick="buyNow()">
+                            Buy Now
+                        </button>
+                        <button class="btn-icon" onclick="addToWishlist(1)">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="product-meta">
+                        <p><strong>SKU:</strong> TS-001</p>
+                        <p><strong>Category:</strong> Men's Wear</p>
+                        <p><strong>Tags:</strong> Cotton, T-Shirt, Premium</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs">
+                <div class="tab-headers">
+                    <button class="tab-header active" onclick="openTab('description')">Description</button>
+                    <button class="tab-header" onclick="openTab('reviews')">Reviews (45)</button>
+                    <button class="tab-header" onclick="openTab('shipping')">Shipping Info</button>
+                </div>
+
+                <div class="tab-content active" id="description">
+                    <h3>Product Description</h3>
+                    <p>Detailed product description goes here...</p>
+                </div>
+
+                <div class="tab-content" id="reviews">
+                    <!-- Reviews will go here -->
+                </div>
+
+                <div class="tab-content" id="shipping">
+                    <h3>Shipping Information</h3>
+                    <p>Free shipping on orders above ₹999...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

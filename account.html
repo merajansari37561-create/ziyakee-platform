@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account - ZIYAKEE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Same Header -->
+
+    <section class="account-section">
+        <div class="container">
+            <div class="account-wrapper">
+                <!-- Sidebar -->
+                <aside class="account-sidebar">
+                    <div class="user-info">
+                        <img src="https://via.placeholder.com/100" alt="User">
+                        <h3>Rahul Sharma</h3>
+                        <p>rahul@email.com</p>
+                    </div>
+                    
+                    <ul class="account-menu">
+                        <li class="active"><a href="#dashboard"><i class="fas fa-dashboard"></i> Dashboard</a></li>
+                        <li><a href="#orders"><i class="fas fa-shopping-bag"></i> Orders</a></li>
+                        <li><a href="#wishlist"><i class="fas fa-heart"></i> Wishlist</a></li>
+                        <li><a href="#addresses"><i class="fas fa-map-marker-alt"></i> Addresses</a></li>
+                        <li><a href="#profile"><i class="fas fa-user"></i> Profile</a></li>
+                        <li><a href="#logout"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="account-content">
+                    <h2>My Dashboard</h2>
+                    
+                    <div class="dashboard-stats">
+                        <div class="stat-card">
+                            <i class="fas fa-shopping-bag"></i>
+                            <div>
+                                <h4>Total Orders</h4>
+                                <p>12</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Wishlist</h4>
+                                <p>8</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stat-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Addresses</h4>
+                                <p>2</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h3>Recent Orders</h3>
+                    <table class="orders-table">
+                        <thead>
+                            <tr>
+                                <th>Order ID</th>
+                                <th>Date</th>
+                                <th>Total</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ORD001</td>
+                                <td>2026-03-09</td>
+                                <td>₹2,499</td>
+                                <td><span class="status delivered">Delivered</span></td>
+                                <td><a href="#" class="view-link">View</a></td>
+                            </tr>
+                            <tr>
+                                <td>#ORD002</td>
+                                <td>2026-03-08</td>
+                                <td>₹1,899</td>
+                                <td><span class="status shipped">Shipped</span></td>
+                                <td><a href="#" class="view-link">View</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Same Footer -->
+</body>
+</html>
